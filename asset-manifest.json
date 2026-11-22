@@ -1,18 +1,18 @@
 {
   "files": {
     "main.css": "/static/css/main.475fbf9b.css",
-    "main.js": "/static/js/main.d88e46f1.js",
+    "main.js": "/static/js/main.7be62319.js",
     "static/js/453.1e3ff41f.chunk.js": "/static/js/453.1e3ff41f.chunk.js",
-    "static/media/CV_Mohamed_Amine_Koubaa_FR.pdf": "/static/media/CV_Mohamed_Amine_Koubaa_FR.d60cd463d80ce39de96f.pdf",
-    "static/media/CV_Mohamed_Amine_Koubaa_EN.pdf": "/static/media/CV_Mohamed_Amine_Koubaa_EN.b8c493c09bf7b196c028.pdf",
+    "static/media/CV_Mohamed_Amine_Koubaa_FR.pdf": "/static/media/CV_Mohamed_Amine_Koubaa_FR.da43e2a8efc43e61ca2a.pdf",
+    "static/media/CV_Mohamed_Amine_Koubaa_EN.pdf": "/static/media/CV_Mohamed_Amine_Koubaa_EN.d2cc170b638b3a540e0c.pdf",
     "static/media/icomoon.ttf?8mc8ao": "/static/media/icomoon.26fba05603ddcf5a7c48.ttf",
     "index.html": "/index.html",
     "main.475fbf9b.css.map": "/static/css/main.475fbf9b.css.map",
-    "main.d88e46f1.js.map": "/static/js/main.d88e46f1.js.map",
+    "main.7be62319.js.map": "/static/js/main.7be62319.js.map",
     "453.1e3ff41f.chunk.js.map": "/static/js/453.1e3ff41f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.475fbf9b.css",
-    "static/js/main.d88e46f1.js"
+    "static/js/main.7be62319.js"
   ]
 }
