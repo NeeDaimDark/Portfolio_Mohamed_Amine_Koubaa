@@ -4,7 +4,7 @@ import resumeFrench from "../CV_Mohamed_Amine_Koubaa_FR.pdf";
 
 export const profile = {
   name: "Mohamed Amine Koubaa",
-  email: "medaminekoubaa4@gmail.com",
+  email: "mouhamedamine.koubaa@gmail.com",
   phone: "+33 7 56 82 47 87",
   resumes: { en: resumeEnglish, fr: resumeFrench },
 };
