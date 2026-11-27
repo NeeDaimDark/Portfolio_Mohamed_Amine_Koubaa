@@ -180,6 +180,93 @@
     }
   },
   {
+    "slug": "allgo",
+    "title": "Allgo",
+    "category": "WEB",
+    "summary": {
+      "en": "Web platform for service companies that brings bank accounts, invoicing, contracts, consultant timesheets, payroll and leave together, with a dedicated space for each role.",
+      "fr": "Plateforme web pour sociétés de services : comptes bancaires, facturation, contrats, comptes rendus d'activité, paie et congés réunis, avec un espace dédié à chaque rôle."
+    },
+    "description": {
+      "en": "Allgo is a web platform that runs the day-to-day of service and consulting companies, with spaces for owners, accountants, HR, employees and contractors. It covers bank statement import and reconciliation, cash registers, partners, invoices and credit notes, transfer orders, client contracts, monthly timesheets, payroll, leave and company documents. Each user works in the role they hold in each company, in French, English or Arabic.",
+      "fr": "Allgo est une plateforme web qui gère le quotidien des sociétés de services et de conseil, avec un espace propriétaire, comptable, RH, employé et prestataire. Elle couvre l'import et le rapprochement des relevés bancaires, les caisses, les partenaires, les factures et avoirs, les ordres de virement, les contrats clients, les comptes rendus d'activité, la paie, les congés et les documents. Chacun travaille avec le rôle qu'il détient dans chaque entreprise, en français, anglais ou arabe."
+    },
+    "value": {
+      "en": {
+        "title": "Run the company from one place",
+        "lines": [
+          "Finance, billing and HR share the same data, from bank to payslip.",
+          "Each person gets the tools of their role, in their own language."
+        ]
+      },
+      "fr": {
+        "title": "Toute l'entreprise au même endroit",
+        "lines": [
+          "Finance, facturation et RH partagent les mêmes données, de la banque à la fiche de paie.",
+          "Chacun dispose des outils de son rôle, dans sa langue."
+        ]
+      }
+    },
+    "videos": {
+      "en": "video-en.mp4",
+      "fr": "video-fr.mp4"
+    },
+    "posters": {
+      "en": "poster-en.jpg",
+      "fr": "poster-fr.jpg"
+    },
+    "screens": {
+      "en": [
+        "screens/01.jpg",
+        "screens/02.jpg",
+        "screens/03.jpg",
+        "screens/04.jpg",
+        "screens/05.jpg",
+        "screens/06.jpg",
+        "screens/07.jpg",
+        "screens/08.jpg",
+        "screens/09.jpg",
+        "screens/10.jpg",
+        "screens/11.jpg",
+        "screens/12.jpg",
+        "screens/13.jpg",
+        "screens/14.jpg",
+        "screens/15.jpg",
+        "screens/16.jpg",
+        "screens/17.jpg",
+        "screens/18.jpg",
+        "screens/19.jpg",
+        "screens/20.jpg"
+      ],
+      "fr": [
+        "screens/01-fr.jpg",
+        "screens/02.jpg",
+        "screens/03-fr.jpg",
+        "screens/04.jpg",
+        "screens/05.jpg",
+        "screens/06.jpg",
+        "screens/07-fr.jpg",
+        "screens/08.jpg",
+        "screens/09.jpg",
+        "screens/10-fr.jpg",
+        "screens/11.jpg",
+        "screens/12.jpg",
+        "screens/13-fr.jpg",
+        "screens/14-fr.jpg",
+        "screens/15.jpg",
+        "screens/16.jpg",
+        "screens/17.jpg",
+        "screens/18.jpg",
+        "screens/19.jpg",
+        "screens/20.jpg"
+      ]
+    },
+    "report": {
+      "en": "report/en.html",
+      "fr": "report/fr.html"
+    }
+  },
+  {
     "slug": "career",
     "title": "Career",
     "category": "WEB",
